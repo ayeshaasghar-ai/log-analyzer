@@ -355,3 +355,10 @@ The following screenshots demonstrate the project's development and testing prog
 ![Week 5 Final Automated Tests](screenshots/week5-final-tests.png)
 
 ![Week 5 Range Benchmark](screenshots/week5-benchmark.png)
+![Week 5 Fresh Clone Verification](screenshots/week5-fresh-clone.png)
+
+![Week 5 Range Benchmark - Fresh Clone](screenshots/week5-range-benchmark.png)
+
+![Week 5 Top-K Benchmark - Fresh Clone](screenshots/week5-topk-benchmark.png)
+
+![Week 5 Sliding Window Benchmark - Fresh Clone](screenshots/week5-window-benchmark.png)
