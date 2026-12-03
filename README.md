@@ -4,6 +4,10 @@ A C++17 tool that reads server logs, analyzes errors, detects unusual activity, 
 
 The project implements a hash map, min-heap, ring-buffer deque, and segment tree from scratch. Results are verified using automated tests, standard-library comparisons, and an independent Python reference.
 
+## Project Documentation
+
+- [Read the Complete Project Case Study](CASE_STUDY.md)
+
 ## Project Status
 
 - **Week 1:** Log generator, parser, input validation, and log-level counts.
