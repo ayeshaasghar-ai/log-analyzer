@@ -24,6 +24,35 @@ The project implements a hash map, min-heap, ring-buffer deque, and segment tree
 - Query total errors and the busiest minute within a time range.
 - Benchmark different algorithms and data structures.
 
+## Architecture
+
+```mermaid
+flowchart TD
+    A["Server Log File"] --> B["File Reader"]
+    B --> C["Line Parser"]
+    C --> D{"Validation"}
+    D -->|Invalid| E["Count Bad / Blank Lines"]
+    D -->|Valid| F["LogEntry"]
+
+    F --> G["Log Analysis"]
+
+    G --> H["Custom Hash Map"]
+    G --> I["Custom Min-Heap"]
+    G --> J["RingDeque"]
+    G --> K["Segment Tree"]
+
+    H --> L["Statistics & Error-Code Queries"]
+    I --> M["Top-K Busiest Hours"]
+    J --> N["Sliding-Window Spike Detection"]
+    N --> O["Incident Merging"]
+    K --> P["Range Sum & Maximum Queries"]
+
+    L --> Q["Terminal Results"]
+    M --> Q
+    O --> Q
+    P --> Q
+```
+
 ## Requirements
 
 - C++17-compatible compiler (such as g++)
